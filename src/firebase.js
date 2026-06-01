@@ -1,9 +1,6 @@
-// Import the functions you need from the SDKs you need
 import { initializeApp } from "firebase/app";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
+import { getDatabase } from "firebase/database";
 
-// Your web app's Firebase configuration
 const firebaseConfig = {
   apiKey: "AIzaSyAry8GQ2dh9YQVyANYjIya4ZvMI470vW2M",
   authDomain: "golf-tracker-8da2e.firebaseapp.com",
@@ -14,5 +11,5 @@ const firebaseConfig = {
   appId: "1:338827295704:web:90dbd1f8bef890c02d90ad"
 };
 
-// Initialize Firebase
 const app = initializeApp(firebaseConfig);
+export const db = getDatabase(app);
